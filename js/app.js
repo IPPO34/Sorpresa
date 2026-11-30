@@ -523,8 +523,7 @@
   });
 
     /* ---------- música: arranca con el primer toque (el navegador no permite sonido sin un toque) ---------- */
-    function musicaConPrimerToque(e) {
-    if (pClave.classList.contains("activa")) return;                    // en la pantalla de la clave no suena: empieza al pulsar Entrar
+    function musicaConPrimerToque(e) {                  // en la pantalla de la clave no suena: empieza al pulsar Entrar
     if (e.target.closest && e.target.closest("#btn-musica")) return;   // el botón de música se maneja solo
     if (LS.get("musica", true) !== false && musica.paused) intentarMusica();
     document.removeEventListener("pointerdown", musicaConPrimerToque, true);
