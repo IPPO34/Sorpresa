@@ -524,6 +524,7 @@
 
     /* ---------- música: arranca con el primer toque (el navegador no permite sonido sin un toque) ---------- */
    
+
 function musicaConPrimerToque(e) {
   if (e.target.closest && e.target.closest("#btn-musica")) return;
 
@@ -535,6 +536,7 @@ function musicaConPrimerToque(e) {
 
   const comprobarReproduccion = () => {
     if (!musica.paused) {
+      document.removeEventListener("click", musicaConPrimerToque, true);
       document.removeEventListener("pointerdown", musicaConPrimerToque, true);
       document.removeEventListener("touchstart", musicaConPrimerToque, true);
       document.removeEventListener("keydown", musicaConPrimerToque, true);
@@ -544,9 +546,11 @@ function musicaConPrimerToque(e) {
   musica.addEventListener("playing", comprobarReproduccion, { once: true });
 }
 
+document.addEventListener("click", musicaConPrimerToque, true);
 document.addEventListener("pointerdown", musicaConPrimerToque, true);
 document.addEventListener("touchstart", musicaConPrimerToque, true);
 document.addEventListener("keydown", musicaConPrimerToque, true);
+
 
     /* ---------- corazones que salen al tocar o hacer clic ---------- */
   function corazonesEn(x, y, n) {
