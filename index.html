@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2A0710">
+  <title>Nuestra Historia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ============ DECORACIÓN: cintas, lazos, corazones, luna ============ -->
+  <div id="decor" aria-hidden="true">
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <path id="cp1" d="M-20 10 C 70 30, 120 90, 78 150 S 10 250, 100 335"/>
+        <path id="cp2" d="M-20 130 C 40 135, 95 175, 62 240"/>
+        <radialGradient id="gLuna" cx="32%" cy="30%" r="80%">
+          <stop offset="0" stop-color="#fff6d6"/><stop offset=".45" stop-color="#f4d58f"/><stop offset="1" stop-color="#c58a35"/>
+        </radialGradient>
+        <mask id="mLuna">
+          <rect width="100" height="100" fill="#000"/>
+          <circle cx="46" cy="54" r="38" fill="#fff"/>
+          <circle cx="65" cy="40" r="33" fill="#000"/>
+        </mask>
+        <symbol id="luna" viewBox="0 0 100 100" overflow="visible">
+          <rect width="100" height="100" fill="url(#gLuna)" mask="url(#mLuna)"/>
+        </symbol>
+        <symbol id="brillo" viewBox="0 0 100 100" overflow="visible">
+          <path d="M50 0 Q54 46 100 50 Q54 54 50 100 Q46 54 0 50 Q46 46 50 0Z" fill="#fff0c2"/>
+        </symbol>
+        <symbol id="corazon" viewBox="0 0 24 24" overflow="visible">
+          <path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="none" stroke="#e8c27a" stroke-width="1.4" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="cinta" viewBox="0 0 160 320" overflow="visible">
+          <g fill="none">
+            <use href="#cp1" stroke="#5a0a18" stroke-width="15"/>
+            <use href="#cp1" stroke="#a8162d" stroke-width="10.5"/>
+            <use href="#cp1" stroke="#d92e49" stroke-width="3.6" opacity=".8" transform="translate(-1.5,0)"/>
+            <use href="#cp1" stroke="#ff9aa8" stroke-width="1" opacity=".55" transform="translate(-3,0)"/>
+            <use href="#cp2" stroke="#5a0a18" stroke-width="11"/>
+            <use href="#cp2" stroke="#9c1429" stroke-width="7.5"/>
+            <use href="#cp2" stroke="#d92e49" stroke-width="2.2" opacity=".75" transform="translate(-1,0)"/>
+          </g>
+        </symbol>
+        <symbol id="lazo" viewBox="0 0 60 50" overflow="visible">
+          <path d="M30 26 C 18 3, 1 6, 4 22 C 6 39, 21 43, 30 26Z" fill="#b8182f" stroke="#6e0b1c" stroke-width="1.2"/>
+          <path d="M30 26 C 42 3, 59 6, 56 22 C 54 39, 39 43, 30 26Z" fill="#b8182f" stroke="#6e0b1c" stroke-width="1.2"/>
+          <path d="M27 27 L12 48 L24 44 L30 30Z" fill="#9c1429" stroke="#6e0b1c" stroke-width="1"/>
+          <path d="M33 27 L48 48 L36 44 L30 30Z" fill="#9c1429" stroke="#6e0b1c" stroke-width="1"/>
+          <path d="M10 16 C 14 10, 21 11, 25 20" fill="none" stroke="#ff8a9a" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+          <path d="M50 16 C 46 10, 39 11, 35 20" fill="none" stroke="#ff8a9a" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+          <ellipse cx="30" cy="26" rx="6.5" ry="5.5" fill="#cf2a44" stroke="#6e0b1c" stroke-width="1.1"/>
+        </symbol>
+      </defs>
+    </svg>
+    <svg class="rib rib-1" viewBox="0 0 160 320"><use href="#cinta"/></svg>
+    <svg class="rib rib-2" viewBox="0 0 160 320"><use href="#cinta"/></svg>
+    <svg class="rib rib-3" viewBox="0 0 160 320"><use href="#cinta"/></svg>
+    <svg class="rib rib-4" viewBox="0 0 160 320"><use href="#cinta"/></svg>
+  </div>
+
+  <canvas id="polvo" aria-hidden="true"></canvas>
+
+  <!-- ============ PANTALLA 1: CLAVE ============ -->
+  <main id="pantalla-clave" class="pantalla activa">
+    <div class="fotos-esquinas" aria-hidden="true">
+      <figure class="polaroid pol-a"><img src="media/fotos/esq1.jpeg" alt=""></figure>
+      <figure class="polaroid pol-b"><img src="media/fotos/esq2.jpeg" alt=""></figure>
+    </div>
+
+    <div class="luna" aria-hidden="true"></div>
+
+    <section class="tarjeta-clave">
+      <div class="candado-corazon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.4-9.5 9-9.5 9z" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="#2A0710"/><rect x="11.3" y="12" width="1.4" height="3.4" rx=".7" fill="#2A0710"/></svg>
+      </div>
+      <h1 class="script">Solo para ti</h1>
+      <div class="adorno" aria-hidden="true"><span></span>♡<span></span></div>
+      <p class="sub">Escribe la fecha en que empezó todo mi amorcito 💗</p>
+      <form id="form-clave" autocomplete="off">
+        <input id="input-clave" type="text" inputmode="numeric" maxlength="10"
+               placeholder="• • • • • •" aria-label="Clave de acceso">
+        <p id="msg-clave" class="msg-clave" role="alert"></p>
+        <button type="submit" class="btn-oro">Entrar ♡</button>
+      </form>
+    </section>
+  </main>
+
+    <!-- ============ PANTALLA 2: LA CARTA ============ -->
+  <main id="pantalla-carta" class="pantalla">
+        <div class="fotos-esquinas" aria-hidden="true">
+      <figure class="polaroid pol-a"><img src="media/fotos/c1.jpeg" alt=""></figure>
+      <figure class="polaroid pol-b"><img src="media/fotos/c2.jpeg" alt=""></figure>
+      <figure class="polaroid pol-c"><img src="media/fotos/c3.jpeg" alt=""></figure>
+      <figure class="polaroid pol-d"><img src="media/fotos/c4.jpeg" alt=""></figure>
+      <figure class="polaroid pol-e"><img src="media/fotos/c5.jpeg" alt=""></figure>
+      <figure class="polaroid pol-f"><img src="media/fotos/c6.jpeg" alt=""></figure>
+    </div>
+    <div class="luna" aria-hidden="true"></div>
+
+    <section id="carta-cerrada" class="carta-cerrada">
+      <article class="papel carta-sobre">
+        <div class="sello"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h2 class="script-grande">Para ti mi amorcito 💗</h2>
+        <p></p>
+        <button id="btn-abrir" class="btn-oro" type="button">Abrir ♡</button>
+      </article>
+    </section>
+
+    <section id="carta-abierta" class="carta-abierta" hidden>
+      <article id="carta-papel" class="papel papel-grande"></article>
+      <button id="btn-sorpresa" class="btn-oro btn-sorpresa" type="button">Abrir la sorpresa ♡</button>
+    </section>
+  </main>
+
+  <!-- ============ PANTALLA 3: CALENDARIO ============ -->
+  <main id="pantalla-calendario" class="pantalla">
+    <div class="fotos-esquinas" aria-hidden="true">
+      <figure class="polaroid pol-a"><img src="media/fotos/a1.jpeg" alt=""></figure>
+      <figure class="polaroid pol-b"><img src="media/fotos/a2.jpeg" alt=""></figure>
+      <figure class="polaroid pol-c"><img src="media/fotos/a3.jpeg" alt=""></figure>
+      <figure class="polaroid pol-d"><img src="media/fotos/a4.jpeg" alt=""></figure>
+      <figure class="polaroid pol-e"><img src="media/fotos/a5.jpeg" alt=""></figure>
+      <figure class="polaroid pol-f"><img src="media/fotos/a6.jpeg" alt=""></figure>
+    </div>
+
+    <div class="luna" aria-hidden="true"></div>
+
+    <header class="cabecera">
+      <h1 class="script titulo">Nuestra Historia</h1>
+      <p class="fechas"><span></span> 29.03.2025 · 03.05.2025 <span></span></p>
+    </header>
+
+    <section id="rejilla" class="rejilla" aria-label="Calendario de 24 puertas"></section>
+
+    <section class="final-wrap">
+      <button id="puerta-final" class="puerta-final" type="button"></button>
+    </section>
+
+    <footer class="pie">
+      <button id="btn-musica" class="toggle-musica" type="button" aria-label="Música" aria-pressed="false">
+        <span class="nota">♪</span><span class="perilla"></span>
+      </button>
+      <p class="script-chico">Una puerta cada día, para ti mi vida ♡</p>
+      <button id="btn-releer" class="btn-releer" type="button">♡ Releer mi carta anterior</button>
+    </footer>
+
+    <div id="aviso-prueba" class="aviso-prueba" hidden></div>
+  </main>
+
+  <!-- ============ VENTANA DE CONTENIDO ============ -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-fondo" data-cerrar></div>
+    <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <button class="modal-x" data-cerrar aria-label="Cerrar">&times;</button>
+      <div id="modal-contenido"></div>
+      <div class="etiqueta-dia" id="modal-etiqueta"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <canvas id="confeti" aria-hidden="true"></canvas>
+
+  <audio id="musica" loop preload="none" src="media/axel_amo.mp3"></audio>
+
+  <script src="js/dias.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

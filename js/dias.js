@@ -1,0 +1,307 @@
+/* =====================================================================
+   dias.js  ·  AQUÍ EDITAS TODO EL CONTENIDO
+   ---------------------------------------------------------------------
+   - Los archivos de media van en las carpetas media/audios, media/videos
+     y media/fotos (los nombres ya están puestos abajo, solo súbelos con
+     ese mismo nombre, o cambia el nombre aquí).
+   - Todo lo que esté entre [[dobles corchetes]] es algo que TIENES que
+     reemplazar por algo tuyo. Abre la web con ?prueba=1 y verás un aviso
+     con los días que aún tienen [[corchetes]] pendientes.
+   - Los saltos de párrafo se escriben con una línea en blanco (\n\n).
+   ===================================================================== */
+
+const CONFIG = {
+  anio: 2026,                       // año del calendario (diciembre de este año)
+  nombreElla: "mi amor",            // cómo aparece en algunos textos
+  firma:    "",             // cómo firmas las cartas
+  fechasClave: ["03052025", "29032025"], // claves válidas: ddmmaaaa (también acepta ddmmaa)
+  pistaClave: "La fecha en que empezó todo (día, mes y año)",
+  whatsapp: "967588716",                     // tu número con código de país, ej: "51987654321". Vacío = no abre WhatsApp
+  musicaFondo: "media/axel_amo.mp3"
+};
+
+const DIAS = [
+  /* ---------------------------- DÍA 1 ---------------------------- */
+  {
+    dia: 1, tipo: "carta",
+    titulo: "Aqui empieza el primer dia mi vida 💗",
+    texto:
+`Hola mi amorcito 💗.
+
+Hoy se abre la primera puerta de algo que hize para ti mi amorcito 💗 Cada dia de que pasa de diciembre vas a abrir una nueva, no te lo di antes porque conociendote se que no aguantarias mi amorcito 💗 jajjaja dia tras dia descubriras lo que hize para ti 💗 Bueno todo esto como sabes comenzo una noche de 29 de marzo del 2025 en la que fuimos a una fiesta sin pensar que nos encontrariamos esa noche y pensar que si cambiabamos algo pequeño no estuvieramos aqui hoy, pero te conoci mi amorcito 💗 decidiste hablarme y desde ese momento te convertiste en el amor de mi vida 💗 gracias por eso mi amorcito 💗 recuerdo que ese dia estuvimos hablando todo el dia y al principio no queria irme de ahi porque pense que quizas no te volveria a ver, pero las cosas se dieron y tuvimos nuestra primera cita y aun recuerdo como si fuera ayer como estabas vestida, te veias muy linda mi vida 💗 lo que me gusto es que me sentia comodo contigo pero a la vez nervioso, senti calidez y paz contigo, en tus ojos podia ver que eras una buena chica y no me equivoque al elegirte mi amorcito 💗 porque ahora que conozco cada parte y cada faceta de ti me doy cuenta que eras mucho mas loca de lo que imagine jjajaja mentira, me di cuenta que no solo eres una buena novia, sino una buena mujer, una buena hija y me enseñaste muchas cosas las cuales no hacia, me hiciste mejor persona de lo que era antes, tengo muchas metas y logros que quiero compartir contigo mi amorcito 💗 se que te esfuerzas mucho a pesar de que digas que no, eres una mujer fuerte a pesar que no te des cuenta, gracias por todo mi amorcito 💗 siempre estare aqui apoyandote y gritando cuando hagas algo cuando nadie mas lo hago y te haga pasar verguenza jajaja, siempre seras mi princesita 💗 a la que siempre cuidare 💗
+
+Te amo mucho mucho muuuuucho 💗.`,
+    cierre: "Te amo mucho..."
+  },
+
+  /* ---------------------------- DÍA 2 ---------------------------- */
+  {
+    dia: 2, tipo: "foto",
+    titulo: "Dia en que te pedi que fueras mi novia 💗",
+    foto: "media/fotos/dia2.jpeg",
+    texto:
+`Bueno mi amorcito 💗 esta foto la tomamos el dia que te pedi que fueras mi novia, la verdad fue muy especial para mi ya que estaba muy nervioso 💗 porq de verdad queria estar contigo, porque por primera vez me senti enamorado de verdad, hacia cosas que nunca habia hecho por nadie, ese dia nos tomamos unos mikes jajaja yo ya habia preprado para decirtelo ese dia pero tenia miedo a que me rechazes o nose que podia pasar, pero no queria que pase un dia mas sin decirte que fueras mi novia, aun recuerdo que llore ese dia jajaja y bueno mi amorcito 💗 solo recordarte que siempre tratare de hacerte feliz con lo poco o mucho que tenga tratare de dar lo mejor, gracias por todo mi amorcito 💗 te amo mucho mucho muuuuuuuuuucho 💗`,
+  },
+
+  /* ---------------------------- DÍA 3 ---------------------------- */
+  {
+    dia: 3, tipo: "cupon",
+    titulo: "Vale por una salida donde quieras",
+    descripcion: "Tu eliges donde quieres ir y yo invito",
+    vence: "31 de marzo de 2027"
+  },
+
+  /* ---------------------------- DÍA 4 ---------------------------- */
+  {
+    dia: 4, tipo: "audio",
+    titulo: "Buenos días, mi amor",
+    archivo: "media/audios/dia4.mp3",
+    texto: "Ponte audífonos y dale play. Son solo unos segundos."
+  },
+
+  /* ---------------------------- DÍA 5 ---------------------------- */
+  {
+    dia: 5, tipo: "acertijo",
+    titulo: "¿Te acuerdas de esa noche?",
+    intro: "Una preguntita para ver si tienes buena memoria.",
+    preguntas: [
+      { q: "¿Qué me ofreciste la primera vez que me hablaste?",
+        respuestas: ["mikes", "mike", "un mikes", "un mike", "mikes ", "mike's", "un mike's"] },
+
+      { q: "¿Qué deje que te llevaras la primera ves que nos vimos?",
+        respuestas: ["chompa", "sueter", "tu chompa", "la chompa", "tu manga larga ", "manga larga"] }
+    ],
+    premio: "¡Correcto! Un Mike's y un \"¿quieres?\" que cambiaron todo. Yo no sabía ni dónde vendían tragos y tú me dijiste \"acá abajo\" sin saber si había tienda jajaja. Ahí empezó todo. Y si fue mi chompa jjajaja♡"
+  },
+
+  /* ---------------------------- DÍA 6 ---------------------------- */
+  {
+    dia: 6, tipo: "video",
+    titulo: "Un mensajito para ti",
+    archivo: "media/videos/dia6.mp4",
+    texto: "Grabado especialmente para este día."
+  },
+
+  /* ---------------------------- DÍA 7 ---------------------------- */
+  {
+    dia: 7, tipo: "cupon",
+    titulo: "Noche de películas en casa",
+    descripcion: "Elegimos la pelicula, compramos snacks, canchita, agüita etc.",
+    vence: "31 de marzo de 2027"
+  },
+
+  /* ---------------------------- DÍA 8 ---------------------------- */
+  {
+    dia: 8, tipo: "razones",
+    titulo: "10 razones por las que te amo mi amorcito 💗",
+    razones: [
+      "Porque aquella noche fuiste tú quien me habló primero.",
+      "Porque me ofreciste un Mike's sin conocerme.",
+      "Porque contigo hasta ir a Bembos se siente como plan perfecto.",
+      "Porque esperamos juntos cada estreno de comedia.",
+      "Porque me haces reír con cualquier webada.",
+      "[[Razón 6: algo que solo tú sabes de ella]]",
+      "[[Razón 7]]",
+      "[[Razón 8]]",
+      "[[Razón 9]]",
+      "Porque contigo todo es más fácil y más bonito."
+    ]
+  },
+
+  /* ---------------------------- DÍA 9 ---------------------------- */
+  {
+    dia: 9, tipo: "audio",
+    titulo: "Una canción para ti",
+    archivo: "media/audios/dia9.mp3",
+    texto:
+`Elegí esta canción por [[explica aquí por qué la elegiste]].
+
+Escúchala completa, por favor.`
+  },
+
+  /* ---------------------------- DÍA 10 --------------------------- */
+  {
+    dia: 10, tipo: "foto",
+    titulo: "Nuestro lugar favorito",
+    foto: "media/fotos/dia10.jpg",
+    texto:
+`Nuestro lugar: Bembos. Podríamos ir a cualquier sitio, pero siempre volvemos ahí.
+
+[[Cuéntale alguna vez en particular que recuerdes: qué pidieron, de qué hablaron, qué pasó.]]`
+  },
+
+  /* ---------------------------- DÍA 11 --------------------------- */
+  {
+    dia: 11, tipo: "cupon",
+    titulo: "Dia de cine",
+    descripcion: "Pelis de terror, snacks incluidos, y yo pongo el pecho para que te abraces.",
+    vence: "31 de marzo de 2027"
+  },
+
+  /* ---------------------------- DÍA 12 --------------------------- */
+  {
+    dia: 12, tipo: "video",
+    titulo: "Todo lo que hemos vivido",
+    archivo: "media/videos/dia12.mp4",
+    texto: "Desde marzo de 2025 hasta hoy. Ponle pantalla completa."
+  },
+
+  /* ---------------------------- DÍA 13 --------------------------- */
+  {
+    dia: 13, tipo: "carta",
+    titulo: "Lo que me enamoró de ti",
+    texto:
+`Aquella noche yo no conocía a nadie y andaba en mi celular. Llegaste tú con un Mike's y un "¿quieres?", y yo, que no sabía ni dónde conseguir tragos, terminé preguntándote. Tú me dijiste "acá abajo" sin saber si había tienda, y yo te creí.
+
+Ahí entendí que contigo todo iba a ser fácil y divertido.
+
+Lo que me enamoró no fue una sola cosa. Fue cómo me hiciste sentir en casa donde no conocía a nadie. [[Agrega 2 o 3 cosas concretas de ella: su risa, una manía, algo que hizo por ti.]]
+
+Gracias por hablarme esa noche.`,
+    cierre: "...mucho, mucho..."
+  },
+
+  /* ---------------------------- DÍA 14 --------------------------- */
+  {
+    dia: 14, tipo: "regalo",
+    titulo: "Un detalle escondido",
+    texto: "Hoy no hay solo mensaje: hay algo físico esperándote. Resuelve la pista y encuéntralo.",
+    pista: "[[Escribe aquí la pista de dónde está escondido el detalle]]"
+  },
+
+  /* ---------------------------- DÍA 15 --------------------------- */
+  {
+    dia: 15, tipo: "acertijo",
+    titulo: "Trivia de nosotros",
+    intro: "Tres preguntas. Si aciertas, te llevas un premio.",
+    preguntas: [
+      { q: "¿En qué fecha nos conocimos? (día, mes y año)",
+        respuestas: ["29032025", "29/03/2025", "29 de marzo de 2025", "29-03-2025", "290325"] },
+      { q: "¿En qué fecha fuimos novios? (día, mes y año)",
+        respuestas: ["03052025", "3/5/2025", "03/05/2025", "3 de mayo de 2025", "3-5-2025", "030525"] },
+      { q: "¿Qué pasa cuando alguien dice \"un mario\"? (cualquier respuesta vale 😄)",
+        respuestas: null }
+    ],
+    premio: "¡Eres una experta en nosotros! Premio: un cupón sorpresa extra, válido para pedir cuando quieras. 🎟️ [[Escribe aquí cuál es el premio]]"
+  },
+
+  /* ---------------------------- DÍA 16 --------------------------- */
+  {
+    dia: 16, tipo: "cupon",
+    titulo: "Una salida a donde tú quieras",
+    descripcion: "Eliges el lugar, el plan y la hora. Yo invito y voy feliz.",
+    vence: "31 de marzo de 2027"
+  },
+
+  /* ---------------------------- DÍA 17 --------------------------- */
+  {
+    dia: 17, tipo: "audio",
+    titulo: "Explicación oficial de \"un mario\"",
+    archivo: "media/audios/dia17.mp3",
+    texto: "Nuestro chiste interno, explicado con total seriedad."
+  },
+
+  /* ---------------------------- DÍA 18 --------------------------- */
+  {
+    dia: 18, tipo: "carta",
+    titulo: "Lo que he aprendido a tu lado",
+    texto:
+`Desde el 3 de mayo de 2025, cuando te pedí que fueras mi novia, he aprendido muchas cosas.
+
+[[Escribe 3 cosas reales que aprendiste o en las que has cambiado a su lado: paciencia, disfrutar planes simples, etc.]]
+
+Tú me haces querer ser mejor, y no por exigencia, sino porque a tu lado da gusto serlo.
+
+Gracias por cada día.`,
+    cierre: "...a la luna..."
+  },
+
+  /* ---------------------------- DÍA 19 --------------------------- */
+  {
+    dia: 19, tipo: "video",
+    titulo: "Gente que te quiere",
+    archivo: "media/videos/dia19.mp4",
+    texto: "Algunos mensajes de personas que te quieren mucho."
+  },
+
+  /* ---------------------------- DÍA 20 --------------------------- */
+  {
+    dia: 20, tipo: "cupon",
+    titulo: "Desayuno en la cama",
+    descripcion: "Yo lo preparo y te lo llevo. Tú solo tienes que despertar con cara de feliz.",
+    vence: "31 de marzo de 2027"
+  },
+
+  /* ---------------------------- DÍA 21 --------------------------- */
+  {
+    dia: 21, tipo: "timeline",
+    titulo: "Nuestra línea de tiempo",
+    items: [
+      { fecha: "29 de marzo de 2025", texto: "Nos conocimos en una fiesta. Un Mike's lo cambió todo.", foto: "media/fotos/tl1.jpg" },
+      { fecha: "3 de mayo de 2025", texto: "Te pedí que fueras mi novia.", foto: "media/fotos/tl2.jpg" },
+      { fecha: "[[Fecha]]", texto: "[[Un momento que quieras recordar]]", foto: "media/fotos/tl3.jpg" },
+      { fecha: "[[Fecha]]", texto: "[[Otro momento]]", foto: "media/fotos/tl4.jpg" },
+      { fecha: "Hoy", texto: "Aquí seguimos, y ojalá por mucho más.", foto: "media/fotos/tl5.jpg" }
+    ]
+  },
+
+  /* ---------------------------- DÍA 22 --------------------------- */
+  {
+    dia: 22, tipo: "playlist",
+    titulo: "Nuestra playlist",
+    texto: "Diez canciones y por qué va cada una.",
+    enlace: "",   // pega aquí el link de tu playlist de Spotify o YouTube
+    canciones: [
+      { nombre: "[[Canción 1 - Artista]]", motivo: "[[Por qué va]]" },
+      { nombre: "[[Canción 2 - Artista]]", motivo: "[[Por qué va]]" },
+      { nombre: "[[Canción 3 - Artista]]", motivo: "[[Por qué va]]" },
+      { nombre: "[[Canción 4 - Artista]]", motivo: "[[Por qué va]]" },
+      { nombre: "[[Canción 5 - Artista]]", motivo: "[[Por qué va]]" }
+    ]
+  },
+
+  /* ---------------------------- DÍA 23 --------------------------- */
+  {
+    dia: 23, tipo: "carta",
+    titulo: "Lo que te prometo",
+    texto:
+`Para el año que viene te prometo:
+
+[[Escribe 4 o 5 promesas: más salidas, ver juntos todos los estrenos de comedia, aguantar las de terror sin taparme los ojos, etc.]]
+
+Y lo más importante: seguir eligiéndote cada día.`,
+    cierre: "...a pasitos de hurón..."
+  },
+
+  /* ---------------------------- DÍA 24 --------------------------- */
+  {
+    dia: 24, tipo: "video",
+    titulo: "Mi mensaje de Nochebuena",
+    archivo: "media/videos/dia24.mp4",
+    texto: "Mañana se abre la última sorpresa."
+  },
+
+  /* ---------------------------- DÍA 25 --------------------------- */
+  {
+    dia: 25, tipo: "final",
+    titulo: "Sorpresa final",
+    texto:
+`Llegamos al final de las puertas, pero no de nuestra historia.
+
+[[Aquí va tu regalo: una invitación, una pista de dónde está, o lo que decidas.]]
+
+Te amo mucho, mucho, mucho, a la luna, a pasitos de hurón sin piernitas.`,
+    cierre: "...sin piernitas. ♡"
+  }
+];
+
+const CARTA = {
+  titulo: "Para ti, mi amorcito 💗",
+  contenido: [
+    `Mi amorcito 💗:`,
+
+    `Bueno mi amorcito 💗 si estas leyendo esto es porque ya es 30 de noviembre y queria hacerte este pequeño detalle para ti mi amorcito 💗 se que quizas no es mucho mi vida 💗 pero lo hago con mucho amor mi amorcito 💗 bueno basicamente lo que hize para ti aqui es algo que descubriras dia a dia, gracias por todo mi amorcito 💗 hasta ahora me haz enseñado muchas cosas y que el verdadero amor si existe porque es lo que estoy viviendo a tu lado, gracias por cada momentito que paso a tu lado y me permitas seguir cuando se que a veces cuesta elegirme cada dia pero te prometo mejorar mi amorcito 💗 aun nos falta mucho lo se mi vida 💗 ya no me imagino con otra persona que no seas tu, me gusta la manera en como me miras y en como te miro yo porque se que no tenemos que fingir el uno al otro 💗 me gusta escucharte hablar incluso cuando no entiendo y aun asi seguirte escuchando en la eternidad 💗 me gusta que el tan solo caminar a tu lado y saber que la felicidad siempre estara a mi lado si estas junto a mi 💗 puede sonar mal esto jajajja pero tambien me gusta discutir contigo y siempre terminar llorando como unos niños sabiendo que a pesar de todo nuestro amor puede mas que eso y todo 💗 me gusta que entre millones de personas que existen mi corazon te conocio y eligió a ti 💗 pero bueno mi amorcito 💗 nunca dudes que te amo hasta la luna a pasitos de huron sin piernitas 💗`,
+
+    "Psdt: un mario?"
+  ]
+};
