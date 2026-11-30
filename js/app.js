@@ -523,14 +523,30 @@
   });
 
     /* ---------- música: arranca con el primer toque (el navegador no permite sonido sin un toque) ---------- */
-    function musicaConPrimerToque(e) {                  // en la pantalla de la clave no suena: empieza al pulsar Entrar
-    if (e.target.closest && e.target.closest("#btn-musica")) return;   // el botón de música se maneja solo
-    if (LS.get("musica", true) !== false && musica.paused) intentarMusica();
-    document.removeEventListener("pointerdown", musicaConPrimerToque, true);
-    document.removeEventListener("keydown", musicaConPrimerToque, true);
-  }
-  document.addEventListener("pointerdown", musicaConPrimerToque, true);
-  document.addEventListener("keydown", musicaConPrimerToque, true);
+   
+function musicaConPrimerToque(e) {
+  if (e.target.closest && e.target.closest("#btn-musica")) return;
+
+  if (LS.get("musica", true) === false) return;
+
+  if (!musica.paused) return;
+
+  intentarMusica();
+
+  const comprobarReproduccion = () => {
+    if (!musica.paused) {
+      document.removeEventListener("pointerdown", musicaConPrimerToque, true);
+      document.removeEventListener("touchstart", musicaConPrimerToque, true);
+      document.removeEventListener("keydown", musicaConPrimerToque, true);
+    }
+  };
+
+  musica.addEventListener("playing", comprobarReproduccion, { once: true });
+}
+
+document.addEventListener("pointerdown", musicaConPrimerToque, true);
+document.addEventListener("touchstart", musicaConPrimerToque, true);
+document.addEventListener("keydown", musicaConPrimerToque, true);
 
     /* ---------- corazones que salen al tocar o hacer clic ---------- */
   function corazonesEn(x, y, n) {
