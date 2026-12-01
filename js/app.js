@@ -87,11 +87,18 @@
   $("#form-clave").addEventListener("submit", e => {
     e.preventDefault();
     const val = $("#input-clave").value.replace(/\D/g, "");
-    if (clavesValidas().includes(val)) {
-      LS.set("entro", true);
-      if (LS.get("musica", true) !== false) intentarMusica();
-      if (LS.get("carta_vista", false)) entrar(false); else mostrarCarta(false);
-    } else {
+    
+if (clavesValidas().includes(val)) {
+  LS.set("musica", true);
+  intentarMusica();
+
+  if (LS.get("carta_vista", false)) {
+    entrar(false);
+  } else {
+    mostrarCarta(false);
+  }
+}
+ else {
       const inp = $("#input-clave");
       $("#msg-clave").textContent = "Mmm, esa no es. Pista: " + CONFIG.pistaClave.toLowerCase() + " ♡";
       inp.classList.remove("sacudir"); void inp.offsetWidth; inp.classList.add("sacudir");
@@ -611,9 +618,5 @@ document.addEventListener("keydown", musicaConPrimerToque, true);
 
   $("#btn-releer").addEventListener("click", () => mostrarCarta(true));
 
-  if (LS.get("entro", false)) {
-    if (LS.get("carta_vista", false)) entrar(false); else mostrarCarta(false);
-  } else {
-    mostrar(pClave);
-  }
+  mostrar(pClave);
 })();
