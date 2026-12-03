@@ -54,9 +54,9 @@ Te amo mucho mucho muuuuucho 💗.`,
   /* ---------------------------- DÍA 4 ---------------------------- */
   {
     dia: 4, tipo: "audio",
-    titulo: "Buenos días, mi amor",
-    archivo: "media/audios/dia4.mp3",
-    texto: "Ponte audífonos y dale play. Son solo unos segundos."
+    titulo: "Hola mi amorcito 💗",
+    archivo: "media/audios/dia4.mp4",
+    texto: "Te hize un pequeño audio mi vida 💗 de un poquito de lo que significas para mi 💗"
   },
 
   /* ---------------------------- DÍA 5 ---------------------------- */
