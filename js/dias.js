@@ -88,7 +88,7 @@ Te amo mucho mucho muuuuucho 💗.`,
 
   /* ---------------------------- DÍA 7 ---------------------------- */
   {
-     dia: 9, tipo: "audio",
+     dia: 7, tipo: "audio",
     titulo: "Una canción para ti mi amorcito 💗",
     archivo: "media/audios/dia9.mp3",
     texto:
@@ -116,7 +116,7 @@ Te amo mucho mucho muuuuucho 💗.`,
 
   /* ---------------------------- DÍA 9 ---------------------------- */
   {
-    dia: 7, tipo: "video",
+    dia: 9, tipo: "video",
     titulo: "Un mensajito para ti",
     archivo: "media/videos/dia6.mp4",
     texto: "Grabado especialmente para este día."
