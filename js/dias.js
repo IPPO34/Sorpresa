@@ -62,32 +62,37 @@ Te amo mucho mucho muuuuucho 💗.`,
   /* ---------------------------- DÍA 5 ---------------------------- */
   {
     dia: 5, tipo: "acertijo",
-    titulo: "¿Te acuerdas de esa noche?",
-    intro: "Una preguntita para ver si tienes buena memoria.",
+    titulo: "¿Te acuerdas de esa noche mi amorcito 💗?",
+    intro: "Una preguntitas",
     preguntas: [
       { q: "¿Qué me ofreciste la primera vez que me hablaste?",
         respuestas: ["mikes", "mike", "un mikes", "un mike", "mikes ", "mike's", "un mike's"] },
 
       { q: "¿Qué deje que te llevaras la primera ves que nos vimos?",
-        respuestas: ["chompa", "sueter", "tu chompa", "la chompa", "tu manga larga ", "manga larga"] }
+        respuestas: ["chompa", "sueter", "tu chompa", "la chompa", "tu manga larga ", "manga larga"] },
+
+       { q: "¿Que es lo que siempre hacemos juntos y nos gusta?",
+        respuestas: ["comer", "tragar", "comer juntos", "comer juntitos", "alimentarnos"] }
     ],
-    premio: "¡Correcto! Un Mike's y un \"¿quieres?\" que cambiaron todo. Yo no sabía ni dónde vendían tragos y tú me dijiste \"acá abajo\" sin saber si había tienda jajaja. Ahí empezó todo. Y si fue mi chompa jjajaja♡"
+    premio: "¡Correcto! mi amorcito 💗 la primera vez que hablamos me ofreciste un mikes y recuerdo muy bien ese dia jjajaa, fue unico la verdad, la forma en como coincidimos, me encanta como tu estabas como si fueras a una pijamada jajajaj pero bueno mi amorcito 💗 gracias a que me hablaste ahora estamos aqui juntitos, gracias por eso mi amorcito 💗 por permitirme conocerte y ahora te convertiste en el amor de mi vida 💗 y tambien si lo que te llevaste fue mi chompa jajaja recuerdo que ese dia estaba haciendo un frio, extraño esos tiempos pero bueno mi amorcito 💗 obviamente preferiria mil veces pasar frio yo a que tu lo hagas mi amorcito 💗 a pesar que recien nos conociamos me tranmitiste mucha confianza y paz, como si ya te hubiera conocido o te esparaba desde antes y no dudo que la persona que espere 21 años eras tu mi amorcito 💗 te amo mucho mucho muuuucho 💗 gracias por siempre estar a mi lado a pesar de todo mi amorcito 💗 eres la mejor novia del mundo 💗 te amooooooooooooo 💗"
   },
 
   /* ---------------------------- DÍA 6 ---------------------------- */
   {
-    dia: 6, tipo: "video",
-    titulo: "Un mensajito para ti",
-    archivo: "media/videos/dia6.mp4",
-    texto: "Grabado especialmente para este día."
+    dia: 6, tipo: "cupon",
+    titulo: "Noche de películas en casa",
+    descripcion: "Elegimos la pelicula mi amorcito 💗, compramos snacks, canchita, agüita etc.",
+    vence: "31 de marzo de 2027"
+    
   },
 
   /* ---------------------------- DÍA 7 ---------------------------- */
   {
-    dia: 7, tipo: "cupon",
-    titulo: "Noche de películas en casa",
-    descripcion: "Elegimos la pelicula, compramos snacks, canchita, agüita etc.",
-    vence: "31 de marzo de 2027"
+     dia: 9, tipo: "audio",
+    titulo: "Una canción para ti mi amorcito 💗",
+    archivo: "media/audios/dia9.mp3",
+    texto:
+`Elegí esta canción porque cada vez que la escucho nose porque pero termino llorando jajaja me transmite muchas cosas y me lleva al dia que te cante esta cancion y termine chillando jajajaj te amo mucho mi amorcito 💗 solo cierra los ojos y escuchala y recuerda la vez que te lo cante (no importa si cante feo) jajaja`
   },
 
   /* ---------------------------- DÍA 8 ---------------------------- */
@@ -95,28 +100,26 @@ Te amo mucho mucho muuuuucho 💗.`,
     dia: 8, tipo: "razones",
     titulo: "10 razones por las que te amo mi amorcito 💗",
     razones: [
-      "Porque aquella noche fuiste tú quien me habló primero.",
-      "Porque me ofreciste un Mike's sin conocerme.",
-      "Porque contigo hasta ir a Bembos se siente como plan perfecto.",
-      "Porque esperamos juntos cada estreno de comedia.",
-      "Porque me haces reír con cualquier webada.",
-      "[[Razón 6: algo que solo tú sabes de ella]]",
-      "[[Razón 7]]",
-      "[[Razón 8]]",
-      "[[Razón 9]]",
-      "Porque contigo todo es más fácil y más bonito."
-    ]
+      "Porque siempre tratas de hacerme ver el lado positivo 💗",
+      "Porque siempre cuando me siento solo, solo quiero ir y abrazarte eres como mi casita 💗",
+      "Porque contigo cualquier plan es perfecto 💗",
+      "Porque siempre estamos juntitos a pesar de todo 💗",
+      "Porque al verte sonreir darme cuenta que todo valio la pena mi amorcito 💗",
+      "Porque contigo puedo ser yo mismo 💗",
+      "Porque eres el amor de mi vida 💗",
+      "Porque siempre me imagino un futuro jutitos y se que lo lograremos 💗",
+      "Porque siempre estas ahi para mi 💗",
+      "Porque contigo todo es más fácil y más bonito mi amorcito 💗",
+    ],
+     texto: "Te amo mucho mucho muuuuucho mi amorcito 💗"
   },
 
   /* ---------------------------- DÍA 9 ---------------------------- */
   {
-    dia: 9, tipo: "audio",
-    titulo: "Una canción para ti",
-    archivo: "media/audios/dia9.mp3",
-    texto:
-`Elegí esta canción por [[explica aquí por qué la elegiste]].
-
-Escúchala completa, por favor.`
+    dia: 7, tipo: "video",
+    titulo: "Un mensajito para ti",
+    archivo: "media/videos/dia6.mp4",
+    texto: "Grabado especialmente para este día."
   },
 
   /* ---------------------------- DÍA 10 --------------------------- */
