@@ -116,29 +116,32 @@ Te amo mucho mucho muuuuucho 💗.`,
 
   /* ---------------------------- DÍA 9 ---------------------------- */
   {
-    dia: 9, tipo: "video",
-    titulo: "Un mensajito para ti",
-    archivo: "media/videos/dia6.mp4",
-    texto: "Grabado especialmente para este día."
+       
+    dia: 9, tipo: "foto",
+    titulo: "Lo que veo cuando te miro mi amorcito 💗",
+    foto: "media/fotos/dia10.jpg",
+    texto:
+`Bueno mi amorcito 💗 elegi esta foto porque me ecanta es una foto que te tome desprevenida, esta foto me hace pensar en lo afortunado que soy de que estes a mi lado mi amorcito 💗 me hace pensar en que siempre a pesar de todo 
+cuidare y estare pendiente de ti, el de protegerte siempre mi amorcito 💗 me doy cuenta de que no dejaria que nadie te lastime ni yo mismo, de cuidar tu corazoncito y a mi princesita chiquita que tanto amo 💗
+se que muchas veces te lastimo mi amorcito 💗 perdon por eso, se que aveces no hago un buen trabajo haciendote sentir feliz mi amorcito 💗 pero no dudes de lo mucho que te amo que hasta daria mi vida por ti 💗
+gracias por siempre estar para mi amorcito 💗 grcias por entenderme y gracias por siempre apoyarme 💗 y no dudes que yo siempre estare ahi mi vida 💗 de verdad te ves muy hermosa en esta foto mi amorcito 💗 a pesar que digas lo contrario, esos ojito que tanto amo
+y que me transportan a otra dimension 💗 y esa sonrisa que hare lo que sea para todos los dias poder verla 💗 te amo mucho mucho muuuuuucho mi amorcito 💗.`  
   },
 
   /* ---------------------------- DÍA 10 --------------------------- */
   {
-    dia: 10, tipo: "foto",
-    titulo: "Nuestro lugar favorito",
-    foto: "media/fotos/dia10.jpg",
-    texto:
-`Nuestro lugar: Bembos. Podríamos ir a cualquier sitio, pero siempre volvemos ahí.
-
-[[Cuéntale alguna vez en particular que recuerdes: qué pidieron, de qué hablaron, qué pasó.]]`
+     dia: 10, tipo: "cupon",
+    titulo: "Dia de cine",
+    descripcion: "Tu eliges la pelicula mi amorcito 💗, snacks incluidos, y lo que quieras comer",
+    vence: "31 de marzo de 2027"
   },
 
   /* ---------------------------- DÍA 11 --------------------------- */
   {
-    dia: 11, tipo: "cupon",
-    titulo: "Dia de cine",
-    descripcion: "Pelis de terror, snacks incluidos, y yo pongo el pecho para que te abraces.",
-    vence: "31 de marzo de 2027"
+    dia: 11, tipo: "video",
+    titulo: "Un mensajito para ti",
+    archivo: "media/videos/dia6.mp4",
+    texto: "Grabado especialmente para este día."
   },
 
   /* ---------------------------- DÍA 12 --------------------------- */
