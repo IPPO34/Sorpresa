@@ -119,7 +119,7 @@ Te amo mucho mucho muuuuucho 💗.`,
        
     dia: 9, tipo: "foto",
     titulo: "Lo que veo cuando te miro mi amorcito 💗",
-    foto: "media/fotos/dia10.jpg",
+    foto: "media/fotos/dia9.jpeg",
     texto:
 `Bueno mi amorcito 💗 elegi esta foto porque me ecanta es una foto que te tome desprevenida, esta foto me hace pensar en lo afortunado que soy de que estes a mi lado mi amorcito 💗 me hace pensar en que siempre a pesar de todo 
 cuidare y estare pendiente de ti, el de protegerte siempre mi amorcito 💗 me doy cuenta de que no dejaria que nadie te lastime ni yo mismo, de cuidar tu corazoncito y a mi princesita chiquita que tanto amo 💗
