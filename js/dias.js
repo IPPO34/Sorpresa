@@ -138,10 +138,11 @@ y que me transportan a otra dimension 💗 y esa sonrisa que hare lo que sea par
 
   /* ---------------------------- DÍA 11 --------------------------- */
   {
-    dia: 11, tipo: "video",
-    titulo: "Un mensajito para ti",
-    archivo: "media/videos/dia6.mp4",
-    texto: "Grabado especialmente para este día."
+     dia: 11, tipo: "carta",
+    titulo: "Lo que me enamoró de ti mi amorcito 💗",
+    texto:
+`Hola de nuevo mi amorcito 💗 si estas leyendo esto hoy ya es el dia 11 ya casi estamos a la mitad del calendario, bueno mi amorcito 💗 comenzar esto agradeciendote por todo este tiempo a mi lado 💗 y bueno sin saber y darme cuenta me enamore de ti sin saber que lo haria me atrapo la forma en como eras conmigo, por cada detalle que tenias, por cada beso, por cada abrazo, cada momento contigo..., porque siempre estas a mi lado en las malas y en las buenas, porque siempre tus abrazos me llenan de paz, puede sonar raro jajaja pero a veces me siento un niño chiquito cuando estoy echadito contigo abrazandote y sentir tu calidez, y paz que me transmites, por saber quererme, por entenderme cuando a veces ni yo mismo lo hago, por creer en mi siempre a pesar de todo y confiar en mi, entendi que me enamore y estoy enamorado de ti que cada vez al verte mi corazon siempre se alegra, me enamore de ti y no fue porque mis ojos te vieron, fue porque mi corazon y cuerpo se alegraba cada vez que te veia, por tu forma de pensar, por tu forma de actuar, por hacerme una mejor persona a tu lado mi amorcito 💗 y si algun dia me preguntan que es el amor para ti diria tu nombre sin pensarlo 2 veces, y ahora entiendo que tu siempre fuiste la persona borrosa que veia en mis sueños, esa persona que tanto anhelaba tener, al amor de mi vida a mi lado 💗, y podria decir muchas y muchas y muchas cosas mas que me enamoraron de ti mi amorcito 💗 te amo mucho mucho mucho mucho muuuuuucho mi amorcito 💗,
+    cierre: "...mucho, mucho..."
   },
 
   /* ---------------------------- DÍA 12 --------------------------- */
@@ -154,17 +155,10 @@ y que me transportan a otra dimension 💗 y esa sonrisa que hare lo que sea par
 
   /* ---------------------------- DÍA 13 --------------------------- */
   {
-    dia: 13, tipo: "carta",
-    titulo: "Lo que me enamoró de ti",
-    texto:
-`Aquella noche yo no conocía a nadie y andaba en mi celular. Llegaste tú con un Mike's y un "¿quieres?", y yo, que no sabía ni dónde conseguir tragos, terminé preguntándote. Tú me dijiste "acá abajo" sin saber si había tienda, y yo te creí.
-
-Ahí entendí que contigo todo iba a ser fácil y divertido.
-
-Lo que me enamoró no fue una sola cosa. Fue cómo me hiciste sentir en casa donde no conocía a nadie. [[Agrega 2 o 3 cosas concretas de ella: su risa, una manía, algo que hizo por ti.]]
-
-Gracias por hablarme esa noche.`,
-    cierre: "...mucho, mucho..."
+    dia: 13, tipo: "video",
+    titulo: "Un mensajito para ti",
+    archivo: "media/videos/dia6.mp4",
+    texto: "Grabado especialmente para este día."
   },
 
   /* ---------------------------- DÍA 14 --------------------------- */
