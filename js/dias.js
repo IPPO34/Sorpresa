@@ -155,41 +155,41 @@ me enamoraron de ti mi amorcito 💗 te amo mucho mucho mucho mucho muuuuuucho m
   /* ---------------------------- DÍA 12 --------------------------- */
   {
     dia: 12, tipo: "video",
-    titulo: "Todo lo que hemos vivido",
+    titulo: "Un video para ti mi amorcito 💗",
     archivo: "media/videos/dia12.mp4",
-    texto: "Desde marzo de 2025 hasta hoy. Ponle pantalla completa."
+    texto: "Te amo mucho mucho mucho muuuuucho 💗"
   },
 
   /* ---------------------------- DÍA 13 --------------------------- */
   {
-    dia: 13, tipo: "video",
-    titulo: "Un mensajito para ti",
-    archivo: "media/videos/dia6.mp4",
-    texto: "Grabado especialmente para este día."
+    dia: 13, tipo: "cupon",
+    titulo: "Hacerte el desayuno",
+    descripcion: "Yo te preparo el desayuno mi amorcito 💗.",
+    vence: "31 de marzo de 2027"
   },
 
   /* ---------------------------- DÍA 14 --------------------------- */
   {
-    dia: 14, tipo: "regalo",
-    titulo: "Un detalle escondido",
-    texto: "Hoy no hay solo mensaje: hay algo físico esperándote. Resuelve la pista y encuéntralo.",
-    pista: "[[Escribe aquí la pista de dónde está escondido el detalle]]"
-  },
-
-  /* ---------------------------- DÍA 15 --------------------------- */
-  {
-    dia: 15, tipo: "acertijo",
-    titulo: "Trivia de nosotros",
+      dia: 14, tipo: "acertijo",
+    titulo: "Trivia de nosotros mi amorcito 💗",
     intro: "Tres preguntas. Si aciertas, te llevas un premio.",
     preguntas: [
       { q: "¿En qué fecha nos conocimos? (día, mes y año)",
         respuestas: ["29032025", "29/03/2025", "29 de marzo de 2025", "29-03-2025", "290325"] },
       { q: "¿En qué fecha fuimos novios? (día, mes y año)",
         respuestas: ["03052025", "3/5/2025", "03/05/2025", "3 de mayo de 2025", "3-5-2025", "030525"] },
-      { q: "¿Qué pasa cuando alguien dice \"un mario\"? (cualquier respuesta vale 😄)",
+      { q: "¿Qué pasa cuando alguien dice \"un mario\"? (jajaja)",
         respuestas: null }
     ],
-    premio: "¡Eres una experta en nosotros! Premio: un cupón sorpresa extra, válido para pedir cuando quieras. 🎟️ [[Escribe aquí cuál es el premio]]"
+    premio: "Premio: un cupón sorpresa extra, válido para pedir cuando quieras. 🎟️ [[Cocinarte lo que quieras]]"
+  },
+
+  /* ---------------------------- DÍA 15 --------------------------- */
+  {
+    dia: 15, tipo: "regalo",
+    titulo: "Un detalle escondido",
+    texto: "Hoy no hay solo mensaje: hay algo físico esperándote. Resuelve la pista y encuéntralo.",
+    pista: "[[Escribe aquí la pista de dónde está escondido el detalle]]"
   },
 
   /* ---------------------------- DÍA 16 --------------------------- */
@@ -233,10 +233,10 @@ Gracias por cada día.`,
 
   /* ---------------------------- DÍA 20 --------------------------- */
   {
-    dia: 20, tipo: "cupon",
-    titulo: "Desayuno en la cama",
-    descripcion: "Yo lo preparo y te lo llevo. Tú solo tienes que despertar con cara de feliz.",
-    vence: "31 de marzo de 2027"
+     dia: 20, tipo: "video",
+    titulo: "Un mensajito para ti",
+    archivo: "media/videos/dia6.mp4",
+    texto: "Grabado especialmente para este día."
   },
 
   /* ---------------------------- DÍA 21 --------------------------- */
