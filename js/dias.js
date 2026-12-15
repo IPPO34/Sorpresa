@@ -186,18 +186,24 @@ me enamoraron de ti mi amorcito 💗 te amo mucho mucho mucho mucho muuuuuucho m
 
   /* ---------------------------- DÍA 15 --------------------------- */
   {
-    dia: 15, tipo: "regalo",
-    titulo: "Un detalle escondido",
-    texto: "Hoy no hay solo mensaje: hay algo físico esperándote. Resuelve la pista y encuéntralo.",
-    pista: "[[Escribe aquí la pista de dónde está escondido el detalle]]"
+     dia: 15, tipo: "carta",
+    titulo: "Lo que he aprendido a tu lado",
+    texto:
+`Bueno mi amorcito 💗 desde el 3 de mayo cuando te pedi que fueras mi novia, he aprendido muchas cosas que antes las dejaba pasar, gracias por todo este tiempo a tu ladito mi amorcito 💗,
+me mostraste cuando se puede amar tanto a una persona e imaginar un futuro juntos, me enseñaste que el amor es lo mas hermoso del mundo 💗 cuando la otra persona te entiende, me enseñaste 
+que no tengo que fingir ser alguien con la mujer que realmente amo 💗 aprendi a valorar cada dia que paso contigo, ya que uno nunca sabe que pasara mañana, aprendi amarte cada dia que pasa
+mucho mas que ayer, aprendi que a pesar de todo lo malo que pase siempre estaras ahi para mi mi amorcito 💗 me enseñaste que el amor de tu vida si existe 💗 aprendi que a veces no se necesita
+de mucho para ser feliz con la persona que amas , aprendi a tener mas paciencia jajaja, aprendi a confiar mas en mi, me enseñaste que a veces un abrazo puede curarlo todo, aprendi que si amas
+realmente a una persona uno no se rinde tan facil, aprendi a que a pesar de todo siempre te voy amar mi amorcito 💗 y siempre seras mi princesita chiquita mi amorcito 💗 te amo mucho mucho mucho muuuuuuuuuuuuucho 💗`,
+    cierre: "...a la luna..."
   },
 
   /* ---------------------------- DÍA 16 --------------------------- */
-  {
-    dia: 16, tipo: "cupon",
-    titulo: "Una salida a donde tú quieras",
-    descripcion: "Eliges el lugar, el plan y la hora. Yo invito y voy feliz.",
-    vence: "31 de marzo de 2027"
+    {
+    dia: 16, tipo: "foto",
+    titulo: "Mi momento favorito contigo 💗",
+    foto: "media/fotos/dia16.jpg",
+    texto: "Elegí esta foto porque esta foto salio de la nada y la verdad me gusto mucho parece de pelicula jajjaj pero cada foto que estoy contigo mi amorcito 💗 y cada vez que te veo me doy cuenta de la suerte que tengo de tenerte 💗 te amo mucho mucho muuuucho 💗"
   },
 
   /* ---------------------------- DÍA 17 --------------------------- */
@@ -210,17 +216,10 @@ me enamoraron de ti mi amorcito 💗 te amo mucho mucho mucho mucho muuuuuucho m
 
   /* ---------------------------- DÍA 18 --------------------------- */
   {
-    dia: 18, tipo: "carta",
-    titulo: "Lo que he aprendido a tu lado",
-    texto:
-`Desde el 3 de mayo de 2025, cuando te pedí que fueras mi novia, he aprendido muchas cosas.
-
-[[Escribe 3 cosas reales que aprendiste o en las que has cambiado a su lado: paciencia, disfrutar planes simples, etc.]]
-
-Tú me haces querer ser mejor, y no por exigencia, sino porque a tu lado da gusto serlo.
-
-Gracias por cada día.`,
-    cierre: "...a la luna..."
+    dia: 18, tipo: "regalo",
+    titulo: "Un detalle escondido",
+    texto: "Hoy no hay solo mensaje: hay algo físico esperándote. Resuelve la pista y encuéntralo.",
+    pista: "[[Escribe aquí la pista de dónde está escondido el detalle]]"
   },
 
   /* ---------------------------- DÍA 19 --------------------------- */
