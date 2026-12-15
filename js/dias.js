@@ -202,7 +202,7 @@ realmente a una persona uno no se rinde tan facil, aprendi a que a pesar de todo
     {
     dia: 16, tipo: "foto",
     titulo: "Mi momento favorito contigo 💗",
-    foto: "media/fotos/dia16.jpg",
+    foto: "media/fotos/dia16.jpeg",
     texto: "Elegí esta foto porque esta foto salio de la nada y la verdad me gusto mucho parece de pelicula jajjaj pero cada foto que estoy contigo mi amorcito 💗 y cada vez que te veo me doy cuenta de la suerte que tengo de tenerte 💗 te amo mucho mucho muuuucho 💗"
   },
 
