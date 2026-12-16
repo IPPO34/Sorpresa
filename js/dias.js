@@ -208,18 +208,19 @@ realmente a una persona uno no se rinde tan facil, aprendi a que a pesar de todo
 
   /* ---------------------------- DÍA 17 --------------------------- */
   {
-    dia: 17, tipo: "audio",
-    titulo: "Explicación oficial de \"un mario\"",
-    archivo: "media/audios/dia17.mp3",
-    texto: "Nuestro chiste interno, explicado con total seriedad."
+     dia: 17, tipo: "regalo",
+    titulo: "Un detalle escondido mi amorcito 💗",
+    texto: "Resuelve la pista y encuéntralo.",
+    pista 1: "No ocupa espacio en tus manos, pero sí un lugar entero en lo que siento por ti; no viene en caja, sino en tinta.",
+    pista 2: "Tiene un alma oscura que te sigue el paso cuando sales, cargando tus rutinas sin hacer ruido.",
   },
 
   /* ---------------------------- DÍA 18 --------------------------- */
   {
-    dia: 18, tipo: "regalo",
-    titulo: "Un detalle escondido",
-    texto: "Hoy no hay solo mensaje: hay algo físico esperándote. Resuelve la pista y encuéntralo.",
-    pista: "[[Escribe aquí la pista de dónde está escondido el detalle]]"
+    dia: 18, tipo: "audio",
+    titulo: "Explicación oficial de \"un mario\"",
+    archivo: "media/audios/dia17.mp3",
+    texto: "Nuestro chiste interno, explicado con total seriedad."
   },
 
   /* ---------------------------- DÍA 19 --------------------------- */
