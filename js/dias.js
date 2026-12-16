@@ -208,19 +208,24 @@ realmente a una persona uno no se rinde tan facil, aprendi a que a pesar de todo
 
   /* ---------------------------- DÍA 17 --------------------------- */
   {
-     dia: 17, tipo: "regalo",
-    titulo: "Un detalle escondido mi amorcito 💗",
-    texto: "Resuelve la pista y encuéntralo.",
-    pista 1: "No ocupa espacio en tus manos, pero sí un lugar entero en lo que siento por ti; no viene en caja, sino en tinta.",
-    pista 2: "Tiene un alma oscura que te sigue el paso cuando sales, cargando tus rutinas sin hacer ruido.",
+    {
+    dia: 17, tipo: "foto",
+    titulo: "Donde siento paz contigo 💗",
+    foto: "media/fotos/a6.jpeg",
+    texto: `Hola mi amorcito 💗 si estás leyendo esto hoy quiero que veas esta foto y te acuerdes de lo mucho que me llena estar así contigo, abrazándote y mirándote mientras nos reímos de cualquier cosa 💗 
+    no sé si lo notas pero cada vez que te abrazo siento como si el mundo afuera se quedara quieto y solo existiéramos tú y yo, y ahí es donde más tranquilo y feliz me siento 💗 
+    gracias por ser mi refugio, por quererme tanto mi amorcito 💗 y por dejarme amarte cada día un poquito más 💗 te amo mucho mucho mucho mucho muuuuuucho 💗`,
+    cierre: "...a pasitos de huron..."
+  },
   },
 
   /* ---------------------------- DÍA 18 --------------------------- */
   {
-    dia: 18, tipo: "audio",
-    titulo: "Explicación oficial de \"un mario\"",
-    archivo: "media/audios/dia17.mp3",
-    texto: "Nuestro chiste interno, explicado con total seriedad."
+     dia: 18, tipo: "regalo",
+    titulo: "Un detalle escondido mi amorcito 💗",
+    texto: "Resuelve la pista y encuéntralo.",
+    pista 1: "No ocupa espacio en tus manos, pero sí un lugar entero en lo que siento por ti; no viene en caja, sino en tinta.",
+    pista 2: "Tiene un alma oscura que te sigue el paso cuando sales, cargando tus rutinas sin hacer ruido.",
   },
 
   /* ---------------------------- DÍA 19 --------------------------- */
