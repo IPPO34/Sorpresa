@@ -250,6 +250,7 @@ if (clavesValidas().includes(val)) {
       return `<article class="panel">
         <h2 id="modal-titulo">${esc(i.titulo)}</h2>
         <ol class="lista-razones">${i.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ol>
+        ${i.texto ? parrafos(i.texto) : ""}
       </article>`;
     },
     regalo(i) {
