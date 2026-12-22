@@ -208,7 +208,6 @@ realmente a una persona uno no se rinde tan facil, aprendi a que a pesar de todo
 
   /* ---------------------------- DÍA 17 --------------------------- */
   {
-    {
     dia: 17, tipo: "foto",
     titulo: "Donde siento paz contigo 💗",
     foto: "media/fotos/a6.jpeg",
@@ -217,71 +216,103 @@ realmente a una persona uno no se rinde tan facil, aprendi a que a pesar de todo
     gracias por ser mi refugio, por quererme tanto mi amorcito 💗 y por dejarme amarte cada día un poquito más 💗 te amo mucho mucho mucho mucho muuuuuucho 💗`,
     cierre: "...a pasitos de huron..."
   },
-  },
 
   /* ---------------------------- DÍA 18 --------------------------- */
+  /* ---------------------------- DÍA 18 --------------------------- */
   {
-     dia: 18, tipo: "regalo",
-    titulo: "Un detalle escondido mi amorcito 💗",
-    texto: "Resuelve la pista y encuéntralo.",
-    pista 1: "No ocupa espacio en tus manos, pero sí un lugar entero en lo que siento por ti; no viene en caja, sino en tinta.",
-    pista 2: "Tiene un alma oscura que te sigue el paso cuando sales, cargando tus rutinas sin hacer ruido.",
+    dia: 18, tipo: "razones",
+    titulo: "Lo que me haces sentir mi amorcito 💗",
+    razones: [
+      "Contigo me siento en casa mi amorcito 💗",
+      "Contigo me dan ganas de ser mejor cada día 💗",
+      "Contigo hasta los días malos se hacen los mejores a tu lado 💗",
+      "Contigo me siento tranquilo, como si nada pudiera salir mal 💗",
+      "Contigo me siento afortunado, cada día, de que me hayas elegido 💗"
+    ],
+    texto: "Te amo mucho mucho muuuuucho mi amorcito 💗"
   },
 
   /* ---------------------------- DÍA 19 --------------------------- */
   {
-    dia: 19, tipo: "video",
-    titulo: "Gente que te quiere",
-    archivo: "media/videos/dia19.mp4",
-    texto: "Algunos mensajes de personas que te quieren mucho."
+    dia: 19, tipo: "carta",
+    titulo: "Para cuando tengas un mal día 💗",
+    texto:
+`Mi amorcito 💗 si estás leyendo esto es porque quizás hoy no ha sido un buen día, y quería que supieras que no estás sola.
+
+Quiero que recuerdes que eres fuerte, aunque a veces no te des cuenta, que lo estás haciendo mucho mejor de lo que crees, y que no tienes que poder con todo tú sola.
+
+Si hoy estás cansada, descansa. Si estás triste, aquí estoy para escucharte. Y si solo quieres que te abrace sin decir nada, también lo hare mi amorcito 💗
+
+Pase lo que pase, siempre voy a estar de tu lado no lo olvides.
+
+Te amo mucho mucho muuuucho 💗`
   },
+
 
   /* ---------------------------- DÍA 20 --------------------------- */
   {
-     dia: 20, tipo: "video",
-    titulo: "Un mensajito para ti",
-    archivo: "media/videos/dia6.mp4",
-    texto: "Grabado especialmente para este día."
+    dia: 20, tipo: "razones",
+    titulo: "Cosas que quiero hacer contigo mi amorcito 💗",
+    razones: [
+      "Viajar juntitos y conocer lugares que nunca hemos visto 💗",
+      "Tener una noche de bembos, películas y mantita 💗",
+      "Celebrar cada aniversario como si fuera el primero 💗",
+      "Seguir tragando cosas ricas juntos jajaja 💗",
+      "Hacer muchas fotos nuevas y llenar nuestro álbum que compramos de citas 💗",
+      "Cumplir nuestras metas y celebrarlas abrazados 💗",
+      "Llegar a viejitos y recordar todo esto riéndonos 💗",
+      "Y muchas muchas muchas ... cosas mas mi amorcito 💗",
+    ],
+    texto: "Y todo lo que se nos ocurra después, siempre que sea contigo mi amorcito 💗 te amo mucho mucho muuuucho 💗"
   },
 
   /* ---------------------------- DÍA 21 --------------------------- */
   {
-    dia: 21, tipo: "timeline",
-    titulo: "Nuestra línea de tiempo",
-    items: [
-      { fecha: "29 de marzo de 2025", texto: "Nos conocimos en una fiesta. Un Mike's lo cambió todo.", foto: "media/fotos/tl1.jpg" },
-      { fecha: "3 de mayo de 2025", texto: "Te pedí que fueras mi novia.", foto: "media/fotos/tl2.jpg" },
-      { fecha: "[[Fecha]]", texto: "[[Un momento que quieras recordar]]", foto: "media/fotos/tl3.jpg" },
-      { fecha: "[[Fecha]]", texto: "[[Otro momento]]", foto: "media/fotos/tl4.jpg" },
-      { fecha: "Hoy", texto: "Aquí seguimos, y ojalá por mucho más.", foto: "media/fotos/tl5.jpg" }
-    ]
+    dia: 21, tipo: "foto",
+    titulo: "Nuestra línea de tiempo 💗",
+    foto: "media/fotos/dia21.jpg",
+    texto: "Todo lo que hemos vivido, y lo que nos falta por vivir mi amorcito 💗 te amo mucho mucho muuuucho 💗"
   },
 
   /* ---------------------------- DÍA 22 --------------------------- */
-  {
+    {
     dia: 22, tipo: "playlist",
-    titulo: "Nuestra playlist",
-    texto: "Diez canciones y por qué va cada una.",
-    enlace: "",   // pega aquí el link de tu playlist de Spotify o YouTube
+    titulo: "Nuestra playlist 💗",
+    texto: "Algunas canciones que me recuerdan a ti, y por qué mi amorcito 💗",
+    enlace: "",   // pega aquí el link de tu playlist de Spotify o YouTube (opcional)
     canciones: [
-      { nombre: "[[Canción 1 - Artista]]", motivo: "[[Por qué va]]" },
-      { nombre: "[[Canción 2 - Artista]]", motivo: "[[Por qué va]]" },
-      { nombre: "[[Canción 3 - Artista]]", motivo: "[[Por qué va]]" },
-      { nombre: "[[Canción 4 - Artista]]", motivo: "[[Por qué va]]" },
-      { nombre: "[[Canción 5 - Artista]]", motivo: "[[Por qué va]]" }
+      { nombre: "Solo para ti - Camila",
+        motivo: "Porque tú eres el amor de mi vida 💗 esta canción habla de esa persona que siempre estuve esperando, y mi lugar siempre será junto a ti." },
+
+      { nombre: "Solo déjate amar - Kalimba",
+        motivo: "Porque fue tanta la espera hasta que te vi y te conocí 💗 eres la que llena mi alma y quiero que te quedes toda la vida." },
+
+      { nombre: "Te voy a amar - Axel",
+        motivo: "Porque siempre te voy a amar demasiado, hasta daría mi vida por ti 💗 y quiero hacerte sentir cada día lo mucho que te amo mi amorcito 💗." },
+
+      { nombre: "Amo - Axel",
+        motivo: "Porque amo cada parte de ti 💗 amo cómo eres, tu personalidad, cómo eres conmigo, amo todo lo que eres mi amorcito 💗." }
     ]
   },
 
   /* ---------------------------- DÍA 23 --------------------------- */
   {
     dia: 23, tipo: "carta",
-    titulo: "Lo que te prometo",
+    titulo: "Lo que te prometo mi amorcito 💗",
     texto:
-`Para el año que viene te prometo:
+`Bueno mi amorcito 💗 ya casi llegamos al final del calendario y no quería terminar sin hacerte unas promesas para el año que viene.
 
-[[Escribe 4 o 5 promesas: más salidas, ver juntos todos los estrenos de comedia, aguantar las de terror sin taparme los ojos, etc.]]
+Te prometo que vamos a salir mucho más, a conocer lugares nuevos y a repetir las coasas que más nos gustan, porque contigo hasta el plan más simple se siente especial mi amorcito 💗
 
-Y lo más importante: seguir eligiéndote cada día.`,
+Te prometo que vamos a ver muchas peliculas mas al cine, pero no tantas de terror sino salgo todo arañado jajaja.
+
+Te prometo que mejorare como persona porque quiero estar contigo para toda la vida mi amorcito 💗 hasta viejitos 💗 
+
+Te prometo cuidarte siempre, abrazarte fuerte cuando lo necesites, y tenerte paciencia hasta cuando estés enojadita, mi enojona 💗
+
+Y lo más importante: te prometo seguir eligiéndote cada día, hoy, mañana y siempre mi amorcito 💗
+
+Te amo mucho mucho muuuucho 💗`,
     cierre: "...a pasitos de hurón..."
   },
 
