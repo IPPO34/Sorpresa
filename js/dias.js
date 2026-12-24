@@ -318,7 +318,7 @@ Te amo mucho mucho muuuucho 💗`,
 
   /* ---------------------------- DÍA 24 --------------------------- */
   {
-    dia: 24, tipo: "video",
+    dia: 24, tipo: "enlace",
     titulo: "Mi regalo de Nochebuena",
     texto: `Esta noche te preparé algo especial, mi amorcito: una página solo para ti, con todo lo que hemos vivido juntos. Ábrela cuando quieras y quédate un ratito conmigo 💗`,
     enlace: "https://ippo34.github.io/nuestra_historia/",
