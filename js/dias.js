@@ -319,24 +319,20 @@ Te amo mucho mucho muuuucho 💗`,
   /* ---------------------------- DÍA 24 --------------------------- */
   {
     dia: 24, tipo: "video",
-    titulo: "Mi mensaje de Nochebuena",
-    archivo: "media/videos/dia24.mp4",
-    texto: "Mañana se abre la última sorpresa."
+    titulo: "Mi regalo de Nochebuena",
+    texto: `Esta noche te preparé algo especial, mi amorcito: una página solo para ti, con todo lo que hemos vivido juntos. Ábrela cuando quieras y quédate un ratito conmigo 💗`,
+    enlace: "https://ippo34.github.io/nuestra_historia/",
+    boton: "Abrir nuestra historia ♡"
   },
 
   /* ---------------------------- DÍA 25 --------------------------- */
   {
-    dia: 25, tipo: "final",
-    titulo: "Sorpresa final",
-    texto:
-`Llegamos al final de las puertas, pero no de nuestra historia.
-
-[[Aquí va tu regalo: una invitación, una pista de dónde está, o lo que decidas.]]
-
-Te amo mucho, mucho, mucho, a la luna, a pasitos de hurón sin piernitas.`,
-    cierre: "...sin piernitas. ♡"
-  }  }
-];,
+    dia: 25, tipo: "video",
+    titulo: "Mi mensaje de Nochebuena",
+    archivo: "media/videos/dia24.mp4",
+    texto: "Mañana se abre la última sorpresa."
+  }
+];
 
 const CARTA = {
   titulo: "Para ti, mi amorcito 💗",
