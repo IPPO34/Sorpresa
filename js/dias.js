@@ -335,7 +335,7 @@ Te amo mucho mucho muuuucho 💗`,
 
 Te amo mucho, mucho, mucho, a la luna, a pasitos de hurón sin piernitas.`,
     cierre: "...sin piernitas. ♡"
-  }
+  }  }
 ];,
 
 const CARTA = {
