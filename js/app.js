@@ -50,6 +50,7 @@
     regalo:   { icono: "gift",   nombre: "Regalo" },
     timeline: { icono: "clock",  nombre: "Línea de tiempo" },
     playlist: { icono: "phones", nombre: "Playlist" },
+    enlace:   { icono: "gift",   nombre: "Sorpresa" },
     final:    { icono: "heart",  nombre: "Sorpresa final" }
   };
 
@@ -276,6 +277,14 @@ if (clavesValidas().includes(val)) {
         <h2 id="modal-titulo">${esc(i.titulo)}</h2>
         ${i.texto ? parrafos(i.texto) : ""}${link}
         <ul class="canciones">${i.canciones.map(c => `<li><b>${esc(c.nombre)}</b><br>${esc(c.motivo)}</li>`).join("")}</ul>
+      </article>`;
+    },
+    enlace(i) {
+      return `<article class="panel">
+        ${svg("gift", "icono-grande")}
+        <h2 id="modal-titulo">${esc(i.titulo)}</h2>
+        ${i.texto ? parrafos(i.texto) : ""}
+        <p style="text-align:center;margin:22px 0 8px"><a class="btn-oro enlace-btn" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.boton || "Abrir ♡")}</a></p>
       </article>`;
     },
     final(i) {
