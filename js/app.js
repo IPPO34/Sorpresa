@@ -50,6 +50,7 @@
     regalo:   { icono: "gift",   nombre: "Regalo" },
     timeline: { icono: "clock",  nombre: "Línea de tiempo" },
     playlist: { icono: "phones", nombre: "Playlist" },
+    enlace:   { icono: "gift",   nombre: "Sorpresa" },
     final:    { icono: "heart",  nombre: "Sorpresa final" }
   };
 
@@ -87,11 +88,18 @@
   $("#form-clave").addEventListener("submit", e => {
     e.preventDefault();
     const val = $("#input-clave").value.replace(/\D/g, "");
-    if (clavesValidas().includes(val)) {
-      LS.set("entro", true);
-      if (LS.get("musica", true) !== false) intentarMusica();
-      if (LS.get("carta_vista", false)) entrar(false); else mostrarCarta(false);
-    } else {
+    
+if (clavesValidas().includes(val)) {
+  LS.set("musica", true);
+  intentarMusica();
+
+  if (LS.get("carta_vista", false)) {
+    entrar(false);
+  } else {
+    mostrarCarta(false);
+  }
+}
+ else {
       const inp = $("#input-clave");
       $("#msg-clave").textContent = "Mmm, esa no es. Pista: " + CONFIG.pistaClave.toLowerCase() + " ♡";
       inp.classList.remove("sacudir"); void inp.offsetWidth; inp.classList.add("sacudir");
@@ -243,6 +251,7 @@
       return `<article class="panel">
         <h2 id="modal-titulo">${esc(i.titulo)}</h2>
         <ol class="lista-razones">${i.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ol>
+        ${i.texto ? parrafos(i.texto) : ""}
       </article>`;
     },
     regalo(i) {
@@ -268,6 +277,14 @@
         <h2 id="modal-titulo">${esc(i.titulo)}</h2>
         ${i.texto ? parrafos(i.texto) : ""}${link}
         <ul class="canciones">${i.canciones.map(c => `<li><b>${esc(c.nombre)}</b><br>${esc(c.motivo)}</li>`).join("")}</ul>
+      </article>`;
+    },
+    enlace(i) {
+      return `<article class="panel">
+        ${svg("gift", "icono-grande")}
+        <h2 id="modal-titulo">${esc(i.titulo)}</h2>
+        ${i.texto ? parrafos(i.texto) : ""}
+        <p style="text-align:center;margin:22px 0 8px"><a class="btn-oro enlace-btn" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.boton || "Abrir ♡")}</a></p>
       </article>`;
     },
     final(i) {
@@ -523,14 +540,34 @@
   });
 
     /* ---------- música: arranca con el primer toque (el navegador no permite sonido sin un toque) ---------- */
-    function musicaConPrimerToque(e) {                  // en la pantalla de la clave no suena: empieza al pulsar Entrar
-    if (e.target.closest && e.target.closest("#btn-musica")) return;   // el botón de música se maneja solo
-    if (LS.get("musica", true) !== false && musica.paused) intentarMusica();
-    document.removeEventListener("pointerdown", musicaConPrimerToque, true);
-    document.removeEventListener("keydown", musicaConPrimerToque, true);
-  }
-  document.addEventListener("pointerdown", musicaConPrimerToque, true);
-  document.addEventListener("keydown", musicaConPrimerToque, true);
+   
+
+function musicaConPrimerToque(e) {
+  if (e.target.closest && e.target.closest("#btn-musica")) return;
+
+  if (LS.get("musica", true) === false) return;
+
+  if (!musica.paused) return;
+
+  intentarMusica();
+
+  const comprobarReproduccion = () => {
+    if (!musica.paused) {
+      document.removeEventListener("click", musicaConPrimerToque, true);
+      document.removeEventListener("pointerdown", musicaConPrimerToque, true);
+      document.removeEventListener("touchstart", musicaConPrimerToque, true);
+      document.removeEventListener("keydown", musicaConPrimerToque, true);
+    }
+  };
+
+  musica.addEventListener("playing", comprobarReproduccion, { once: true });
+}
+
+document.addEventListener("click", musicaConPrimerToque, true);
+document.addEventListener("pointerdown", musicaConPrimerToque, true);
+document.addEventListener("touchstart", musicaConPrimerToque, true);
+document.addEventListener("keydown", musicaConPrimerToque, true);
+
 
     /* ---------- corazones que salen al tocar o hacer clic ---------- */
   function corazonesEn(x, y, n) {
@@ -591,9 +628,5 @@
 
   $("#btn-releer").addEventListener("click", () => mostrarCarta(true));
 
-  if (LS.get("entro", false)) {
-    if (LS.get("carta_vista", false)) entrar(false); else mostrarCarta(false);
-  } else {
-    mostrar(pClave);
-  }
+  mostrar(pClave);
 })();
